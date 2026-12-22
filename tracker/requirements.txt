@@ -1,0 +1,4 @@
+opencv-python
+numpy
+paho-mqtt>=2.0
+pygrabber; sys_platform == "win32"   # find cameras by name on Windows

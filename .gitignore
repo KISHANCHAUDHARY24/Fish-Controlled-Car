@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+backend/fish.db
+tracker/logs/
+frontend/node_modules/
+frontend/dist/
+
+# Claude Code files (never upload)
+.claude/
+CLAUDE.md
+CLAUDE.local.md
